@@ -1,0 +1,17 @@
+{
+ "v": 2,
+ "name": "1.1.0",
+ "note": "يفهم الجملة، ويعدّل نفسه إذا غلطت، ويحسب ويحوّل العملات، ويحط علامات الترقيم، ونسخة على درايف، وإعدادات جديدة.",
+ "apps": {
+  "app.miqas": {
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.1.0.apk",
+   "sha256": "8cdad6250ff3c1e6559bb7d4935d5e00c3c1291e8f4e078f3e7f64526761e97d",
+   "size": 9179939
+  },
+  "app.miqas.ai": {
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.1.0.apk",
+   "sha256": "6c73c30368a98286f3656533f37dbc39cf90a78ad892cb6110e92daf76805d73",
+   "size": 2372684
+  }
+ }
+}
