@@ -1,16 +1,16 @@
 {
- "v": 5,
- "name": "1.4.0",
- "note": "203 ستكر داخل الكيبورد ومعها ستكراتك، وتقدر تصنع ستكر من كلامك أو صورك، وتضيف أي مجموعة لواتساب. إعدادات جديدة كاملة، وستة ثيمات، وخيار الأزرار المتساوية. وما عاد يغيّر كلماتنا مثل كفو ورايق وشسوي.",
+ "v": 6,
+ "name": "1.4.1",
+ "note": "رجّعنا المسافة تحت الأزرار، فما عاد يغطّي الكيبورد زر التبديل وسهم الإخفاء. وصار لك في «الشكل»، تبويب «الأزرار»: شريط تتحكم فيه بالمسافة، وخيار يخفي الزر والسهم.",
  "apps": {
   "app.miqas": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.4.0.apk",
-   "sha256": "37cfaf73ceeb1e1ff7cc175165bef7ee50b422ac8c26c0720ed0a2fa9e45d564",
-   "size": 34512690
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.4.1.apk",
+   "sha256": "47e3423ccce8203f8d752c9d888048f6cd0eeb291849efd95ddc99b7f23f6894",
+   "size": 34529074
   },
   "app.miqas.ai": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.4.0.apk",
-   "sha256": "e0c7c810d0a762609c3411cc09ffc15405bd270f79718fda9ce58949afca1b53",
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.4.1.apk",
+   "sha256": "c1f95e8b1cf7b12aed95c945d958f79f87eb03f31effd52543fe9a98c2d8e554",
    "size": 2372688
   }
  }
