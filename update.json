@@ -1,16 +1,16 @@
 {
- "v": 6,
- "name": "1.4.1",
- "note": "رجّعنا المسافة تحت الأزرار، فما عاد يغطّي الكيبورد زر التبديل وسهم الإخفاء. وصار لك في «الشكل»، تبويب «الأزرار»: شريط تتحكم فيه بالمسافة، وخيار يخفي الزر والسهم.",
+ "v": 7,
+ "name": "1.5.0",
+ "note": "المسح: اسحب من زر المسح يسار يمسح كلمة كلمة، وفوق يمسح الكل. التصحيح ما عاد يقلب «ما» و«لا»، وزادت له 37 ألف كلمة، والعدّاد صار يحسب صح. المنسوخ يطلع لك أوضح، وتلصق أكثر من شيء مع بعض، وينبهك إذا الرابط يقلّد بنك أو أبشر. لوحة أرقام كبيرة لخانة الجوال والمبلغ. أيقونات الشريط على ترتيبك، ومعها الإيموجي. والخط صار خط جوالك.",
  "apps": {
   "app.miqas": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.4.1.apk",
-   "sha256": "47e3423ccce8203f8d752c9d888048f6cd0eeb291849efd95ddc99b7f23f6894",
-   "size": 34529074
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.5.0.apk",
+   "sha256": "04d723f10723a80ca2489149f6061bbb2bbb20b5ea3ea63ad9ec86741bed86df",
+   "size": 35072447
   },
   "app.miqas.ai": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.4.1.apk",
-   "sha256": "c1f95e8b1cf7b12aed95c945d958f79f87eb03f31effd52543fe9a98c2d8e554",
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.5.0.apk",
+   "sha256": "aa90fda6bbdbaebebed6d4a92051706b55955babf23856686ca1d1ad3ccf3186",
    "size": 2372688
   }
  }
