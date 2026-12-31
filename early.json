@@ -1,0 +1,18 @@
+{
+ "v": 10,
+ "name": "1.6.2",
+ "note": "إصلاح الكلام اللي يتكرر لحاله: إذا انتقلت من مربع لمربع في المواقع وبعض التطبيقات، أو أرسلت وآخر كلمة ما بعدها مسافة، كانت الكلمة القديمة تنكتب مع الجديدة. الحين كل مربع له كلامه. ومعه: خانات البريد وكلمة السر في المواقع تفتح لك إنجليزي على طول.",
+ "apps": {
+  "app.miqas": {
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.2.apk",
+   "sha256": "9155ecc1ccecf523fd206de44b50cbcc7bd7584be24423ba1f656c7c4bd87bc6",
+   "size": 38805026,
+   "light": {
+    "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.2-light.apk",
+    "sha256": "444eeaf580675b313e72969fd897d7f4c619efbf6553e0854385e2ab8f276683",
+    "size": 15398725,
+    "stickers": 1
+   }
+  }
+ }
+}
