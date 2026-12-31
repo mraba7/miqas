@@ -1,23 +1,18 @@
 {
- "v": 8,
- "name": "1.6.0",
- "note": "يفهم الجملة أوسع: يشوف كلمتين قبل كلمتك واللي بعدها، وإذا غيّر كلمة كتبتها يطلع لك زر يرجّعها. كمّل الآية: تكتب أول كلماتها وتطلع كاملة بنصها الصحيح واسم السورة. تكتب بصوتك من داخل مقاس. وضع بسيط بلمسة: أزرار وحروف أكبر، وفوقها 3 أيقونات بس. خط المسح صار ينتهي مع جملتك. وتصلّح خلل: حساباتك وكلمات السر المحفوظة بجوالك صارت تطلع فوق الحروف، وتتعبى بضغطة.",
+ "v": 9,
+ "name": "1.6.1",
+ "note": "خط المسح رجع زي أول: بطول الصف كامل، والكلمات على نفس المسافة مهما كان طول الجملة.",
  "apps": {
   "app.miqas": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.0.apk",
-   "sha256": "bdec338597869bceb67cbcc68b3d10e96aba871f1f016928402b3c1392a5d552",
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.1.apk",
+   "sha256": "0868cb1754b1b0641c4d96bd9aed8eaf35ff6a6007e8a11d0e0632641adf368b",
    "size": 38805026,
    "light": {
-    "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.0-light.apk",
-    "sha256": "271402b4aef8c150af87315eda3c37bae31a5c07fa1212437ef2312f6a011f84",
+    "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.1-light.apk",
+    "sha256": "8f423de283c826b052c174045771c9ec977af8bacf0909b4ce2969bdb988d8e5",
     "size": 15398725,
     "stickers": 1
    }
-  },
-  "app.miqas.ai": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.6.0.apk",
-   "sha256": "998c2579c8194cce37780658f97c599f2628c27f0788150371af3e7c5b29a118",
-   "size": 2372688
   }
  }
 }
