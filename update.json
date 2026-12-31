@@ -1,16 +1,22 @@
 {
- "v": 7,
- "name": "1.5.0",
- "note": "المسح: اسحب من زر المسح يسار يمسح كلمة كلمة، وفوق يمسح الكل. التصحيح ما عاد يقلب «ما» و«لا»، وزادت له 37 ألف كلمة، والعدّاد صار يحسب صح. المنسوخ يطلع لك أوضح، وتلصق أكثر من شيء مع بعض، وينبهك إذا الرابط يقلّد بنك أو أبشر. لوحة أرقام كبيرة لخانة الجوال والمبلغ. أيقونات الشريط على ترتيبك، ومعها الإيموجي. والخط صار خط جوالك.",
+ "v": 9,
+ "name": "1.6.1",
+ "note": "المسح بالسحب: اسحب من زر المسح وتنمسح كلمات، وارجع بإصبعك ترجع. يفهم الجملة أوسع، وإذا غيّر كلمة كتبتها يطلع لك زر يرجّعها. كمّل الآية: تكتب أول كلماتها وتطلع كاملة بنصها الصحيح واسم السورة. تكتب بصوتك من داخل مقاس. الوضع البسيط من الرئيسية: أزرار وحروف أكبر، وفوقها 3 أيقونات بس. وحساباتك وكلمات السر المحفوظة بجوالك صارت تطلع فوق الحروف، وتتعبى بضغطة.",
  "apps": {
   "app.miqas": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.5.0.apk",
-   "sha256": "04d723f10723a80ca2489149f6061bbb2bbb20b5ea3ea63ad9ec86741bed86df",
-   "size": 35072447
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.1.apk",
+   "sha256": "0868cb1754b1b0641c4d96bd9aed8eaf35ff6a6007e8a11d0e0632641adf368b",
+   "size": 38805026,
+   "light": {
+    "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.1-light.apk",
+    "sha256": "8f423de283c826b052c174045771c9ec977af8bacf0909b4ce2969bdb988d8e5",
+    "size": 15398725,
+    "stickers": 1
+   }
   },
   "app.miqas.ai": {
-   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.5.0.apk",
-   "sha256": "aa90fda6bbdbaebebed6d4a92051706b55955babf23856686ca1d1ad3ccf3186",
+   "url": "https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.6.1.apk",
+   "sha256": "ae2b9a3bfba0386ce4bc6839c7c08134c8337d0c96ad8ee99e96eb0124bc6761",
    "size": 2372688
   }
  }
