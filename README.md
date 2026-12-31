@@ -4,10 +4,10 @@
 
 كيبورد عربي لأندرويد يتعلم وين تنزل أصابعك.
 
-**التنزيل، نسخة 1.6.1** (أندرويد 9 وأحدث)
+**التنزيل، نسخة 1.6.3** (أندرويد 9 وأحدث)
 
-1. [مقاس](https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.1.apk): الكيبورد نفسه ومعه 203 ستكر، وحجمه 39 ميقا. ما عنده إذن إنترنت.
-2. [مقاس الذكي](https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.6.1.apk): إضافة للتحديثات وأسعار العملات والذكاء الاصطناعي.
+1. [مقاس](https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-1.6.3.apk): الكيبورد نفسه ومعه 203 ستكر، وحجمه 39 ميقا. ما عنده إذن إنترنت.
+2. [مقاس الذكي](https://raw.githubusercontent.com/mraba7/miqas/main/Miqas-Smart-1.6.3.apk): إضافة للتحديثات وأسعار العملات والذكاء الاصطناعي.
 
 التحديثات بعدها تجي من داخل التطبيق.
 
